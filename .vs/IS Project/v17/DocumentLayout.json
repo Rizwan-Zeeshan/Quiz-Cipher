@@ -1,0 +1,252 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|e:\\semester iv\\is\\lab\\visual studio\\is project\\is project\\decryptquiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\decryptquiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\decryptquiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\decryptquiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\performance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\performance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\quizretake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\quizretake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\teacherpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\teacherpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\studentpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\studentpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\is project\\addteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CCA9E110-CFEA-4062-9EF6-F1665136A6FE}|IS Project\\IS Project.csproj|solutionrelative:is project\\addteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Performance.cs [Design]",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Performance.cs",
+              "RelativeDocumentMoniker": "IS Project\\Performance.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Performance.cs [Design]",
+              "RelativeToolTip": "IS Project\\Performance.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T00:53:10.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cs",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Login.cs",
+              "RelativeDocumentMoniker": "IS Project\\Login.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Login.cs",
+              "RelativeToolTip": "IS Project\\Login.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAewEAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T00:47:24.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Login.cs",
+              "RelativeDocumentMoniker": "IS Project\\Login.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Login.cs [Design]",
+              "RelativeToolTip": "IS Project\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T00:47:22.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Signup.cs",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Signup.cs",
+              "RelativeDocumentMoniker": "IS Project\\Signup.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Signup.cs",
+              "RelativeToolTip": "IS Project\\Signup.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAIAwwBIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T00:46:34.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Signup.cs [Design]",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Signup.cs",
+              "RelativeDocumentMoniker": "IS Project\\Signup.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Signup.cs [Design]",
+              "RelativeToolTip": "IS Project\\Signup.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T00:46:33.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DecryptQuiz.cs [Design]",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\DecryptQuiz.cs",
+              "RelativeDocumentMoniker": "IS Project\\DecryptQuiz.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\DecryptQuiz.cs [Design]",
+              "RelativeToolTip": "IS Project\\DecryptQuiz.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T03:16:03.532Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DecryptQuiz.cs",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\DecryptQuiz.cs",
+              "RelativeDocumentMoniker": "IS Project\\DecryptQuiz.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\DecryptQuiz.cs",
+              "RelativeToolTip": "IS Project\\DecryptQuiz.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAALcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T03:16:06.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Adminpanel.cs [Design]",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Adminpanel.cs",
+              "RelativeDocumentMoniker": "IS Project\\Adminpanel.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\Adminpanel.cs [Design]",
+              "RelativeToolTip": "IS Project\\Adminpanel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T00:42:52.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TeacherPanel.cs [Design]",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\TeacherPanel.cs",
+              "RelativeDocumentMoniker": "IS Project\\TeacherPanel.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\TeacherPanel.cs [Design]",
+              "RelativeToolTip": "IS Project\\TeacherPanel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T00:40:57.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuizRetake.cs [Design]",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\QuizRetake.cs",
+              "RelativeDocumentMoniker": "IS Project\\QuizRetake.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\QuizRetake.cs [Design]",
+              "RelativeToolTip": "IS Project\\QuizRetake.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T03:15:52.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentPanel.cs [Design]",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\StudentPanel.cs",
+              "RelativeDocumentMoniker": "IS Project\\StudentPanel.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\StudentPanel.cs [Design]",
+              "RelativeToolTip": "IS Project\\StudentPanel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T00:38:28.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserData.cs [Design]",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\UserData.cs",
+              "RelativeDocumentMoniker": "IS Project\\UserData.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\UserData.cs [Design]",
+              "RelativeToolTip": "IS Project\\UserData.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T05:52:20.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "addTeacher.cs [Design]",
+              "DocumentMoniker": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\addTeacher.cs",
+              "RelativeDocumentMoniker": "IS Project\\addTeacher.cs",
+              "ToolTip": "E:\\Semester IV\\IS\\Lab\\visual studio\\IS Project\\IS Project\\addTeacher.cs [Design]",
+              "RelativeToolTip": "IS Project\\addTeacher.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T05:45:40.34Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
